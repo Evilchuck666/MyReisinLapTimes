@@ -45,7 +45,7 @@ internal static class CaptureProgram
             ("Example coupe", "0:01:28.125", true, Color.SteelBlue),
             ("Example roadster", "0:01:35.800", false, Color.SeaGreen)
         };
-        foreach (var (name, time, race, colour) in sampleRows)
+        foreach (var (name, time, race, color) in sampleRows)
         {
             Field<TextBox>("TxtCar").Text = name;
             Field<TextBox>("TxtTime").Text = time;
@@ -54,7 +54,7 @@ internal static class CaptureProgram
             var sample = new Bitmap(200, 200);
             using (var g = Graphics.FromImage(sample))
             {
-                g.Clear(colour);
+                g.Clear(color);
                 using var font = new Font("Segoe UI", 16);
                 g.DrawString("SAMPLE", font, Brushes.Black, 40, 85);
             }
@@ -76,7 +76,7 @@ internal static class CaptureProgram
         File.WriteAllText(Path.Combine(args[0], "provenance.json"), JsonSerializer.Serialize(new {
             application = "MyReisinLapTimes",
             capture = "Actual WinForms controls via DrawToBitmap",
-            data = "Three fictional sample cars; colour blocks labelled SAMPLE",
+            data = "Three fictional sample cars; color blocks labeled SAMPLE",
             records = list.Items.Count,
             commit = Environment.GetEnvironmentVariable("GITHUB_SHA")
         }, new JsonSerializerOptions { WriteIndented = true }));
