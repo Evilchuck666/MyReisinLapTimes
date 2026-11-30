@@ -7,7 +7,7 @@
 [![Latest release](https://img.shields.io/github/v/release/Evilchuck666/MyReisinLapTimes?label=download&sort=semver)](https://github.com/Evilchuck666/MyReisinLapTimes/releases/latest)
 [![Build and tests](https://github.com/Evilchuck666/MyReisinLapTimes/actions/workflows/release.yaml/badge.svg?branch=main)](https://github.com/Evilchuck666/MyReisinLapTimes/actions/workflows/release.yaml)
 
-**Keep your car lap times, rank them and export shareable Top 10 images.**
+**Every lap has a place.**
 
 MyReisinLapTimes is a small Windows desktop app for logging lap times of
 different cars. Every time is stored with the car's name, a photo and the type
